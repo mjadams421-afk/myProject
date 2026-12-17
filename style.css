@@ -1,0 +1,57 @@
+html {
+ font-size: 16px;
+ font-family:Arial, Helvetica, sans-serif;
+ background-color: hsl(240, 40%, 90%);
+}
+
+header {
+  display: flex;
+  width: 100%;
+  height: auto;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  border: ridge 3px hsl(240, 95%, 0%);
+  color: hsl(240, 95%, 0%);
+}
+
+main {
+  display: flex;
+  width: 100%;
+  height: auto;
+  color: hsl(240, 95%, 0%); 
+}
+main a {
+    font-size: 1.2rem;
+}
+main a:link {
+  color: hsl(240, 90%, 10%);
+  text-decoration: underline;
+}
+main a:hover {
+  color: hsl(240, 80%, 20%);
+  text-decoration: none;
+}
+main a:active {
+  color: hsl(240, 70%, 30%);
+  text-decoration-style: dashed;
+}
+main a:visited {
+  color: hsl(240, 75%, 40%);
+  text-decoration: underline dotted;
+}
+nav {
+    display: inline-block;
+    position: fixed;
+    right: 0px;
+    top: 50px;
+    width: 100px;
+    height: 300px;
+    border: groove 3px hsl(240, 95%, 0%);
+    color: hsl(240, 95%, 0%); 
+    transition: color 3s linear 2s;
+}
+nav a:hover {
+    color: hsl(240, 80%, 20%);
+}
+
