@@ -15,6 +15,7 @@ header {
   color: hsl(240, 95%, 0%);
 }
 
+/*Grid layout for main content*/
 main .cont {
   display: grid;
   grid-template: repeat (5, 1fr) / 5fr 1fr;
@@ -68,10 +69,11 @@ nav a:hover {
     color: hsl(240, 80%, 20%);
 }
 
+/*Styling for main content and links*/
 main {
   display: inline-flex;
   flex-direction: column;
-  width: 90%;
+  width: 100%;
   height: auto;
   color: hsl(240, 95%, 0%); 
   border: groove 3px hsl(240, 95%, 0%);
