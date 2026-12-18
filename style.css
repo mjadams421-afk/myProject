@@ -12,14 +12,14 @@ header {
   justify-content: center;
   align-items: center;
   border: ridge 3px hsl(240, 95%, 0%);
-  color: hsl(60, 40%, 50%);
-  text-decoration: underline doubled black;
+  color: hsl(60, 70%, 30%);
+  text-decoration: underline solid black;
 }
 
 /*Grid layout for main content*/
 main .cont {
   display: grid;
-  grid-template: repeat (5, 1fr) / 5fr 1fr;
+  grid-template: repeat (6, 1fr) / 5fr 1fr;
   gap: 10px;
   width: 100%;
   height: auto;
@@ -27,43 +27,55 @@ main .cont {
 
 main .cont h2, h4 {
     text-align: center;
-    color: hsl(60, 60%, 40%);
+    color: hsl(60, 60%, 20%);
     text-decoration: underline solid black;
 }
 
-main .cont nav {
-    grid-area: 1/2/span 5/ span 1;
-    border: groove 3px hsl(240, 95%, 0%);
-    color: hsl(240, 95%, 0%); 
-    background-color: hsl(240, 0%, 100%);
-}
-
-main .cont #traffic {
+main .cont article{
     grid-area: 1/1/span 1/ span 1;
     border: groove 3px hsl(240, 95%, 0%);
     color: hsl(240, 95%, 0%); 
     background-color: hsl(240, 0%, 100%);
 }
+
+main .cont nav {
+    grid-area: 1/2/span 1/ span 1;
+    border: groove 3px hsl(240, 95%, 0%);
+    color: hsl(240, 95%, 0%); 
+    background-color: hsl(240, 0%, 100%);
+    transition: background-color 1s ease 0.5s;
+}
+
+main .cont nav:hover {
+    background-color: hsl(240, 0%, 50%);
+}
+
+main .cont #traffic {
+    grid-area: 2/1/span 1/ span 2;
+    border: groove 3px hsl(240, 95%, 0%);
+    color: hsl(240, 95%, 0%); 
+    background-color: hsl(240, 0%, 100%);
+}
 main .cont #geometry {
-    grid-area: 2/1/span 1/ span 1;
+    grid-area: 3/1/span 1/ span 2;
     border: groove 3px hsl(240, 95%, 0%);
     color: hsl(240, 95%, 0%); 
     background-color: hsl(240, 0%, 100%);
 }
 main .cont #laneDesign {
-    grid-area: 3/1/span 1/ span 1;
+    grid-area: 4/1/span 1/ span 2;
     border: groove 3px hsl(240, 95%, 0%);
     color: hsl(240, 95%, 0%); 
     background-color: hsl(240, 0%, 100%);
 }
 main .cont #speedDesign {
-    grid-area: 4/1/span 1/ span 1;
+    grid-area: 5/1/span 1/ span 2;
     border: groove 3px hsl(240, 95%, 0%);
     color: hsl(240, 95%, 0%); 
     background-color: hsl(240, 0%, 100%);
 }
 main .cont #planning {
-    grid-area: 5/1/span 1/ span 1;
+    grid-area: 6/1/span 1/ span 2;
     border: groove 3px hsl(240, 95%, 0%);
     color: hsl(240, 95%, 0%); 
     background-color: hsl(240, 0%, 100%);
