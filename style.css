@@ -12,7 +12,8 @@ header {
   justify-content: center;
   align-items: center;
   border: ridge 3px hsl(240, 95%, 0%);
-  color: hsl(240, 95%, 0%);
+  color: hsl(60, 40%, 50%);
+  text-decoration: underline doubled black;
 }
 
 /*Grid layout for main content*/
@@ -24,12 +25,19 @@ main .cont {
   height: auto;
 }
 
+main .cont h2, h4 {
+    text-align: center;
+    color: hsl(60, 60%, 40%);
+    text-decoration: underline solid black;
+}
+
 main .cont nav {
     grid-area: 1/2/span 5/ span 1;
     border: groove 3px hsl(240, 95%, 0%);
     color: hsl(240, 95%, 0%); 
     background-color: hsl(240, 0%, 100%);
 }
+
 main .cont #traffic {
     grid-area: 1/1/span 1/ span 1;
     border: groove 3px hsl(240, 95%, 0%);
@@ -61,12 +69,12 @@ main .cont #planning {
     background-color: hsl(240, 0%, 100%);
 }
 
-nav  a{
-    color: hsl(240, 95%, 0%);
-    transition: color 3s linear 2s;
-}
-nav a:hover {
-    color: hsl(240, 80%, 20%);
+/*On calcs page*/
+main .cont #calcs {
+    grid-area: 1/1/span 5/ span 2;
+    border: groove 3px hsl(240, 95%, 0%);
+    color: hsl(240, 95%, 0%); 
+    background-color: hsl(240, 0%, 100%);
 }
 
 /*Styling for main content and links*/
@@ -82,7 +90,7 @@ main a {
     font-size: 1.2rem;
 }
 main a:link {
-  color: hsl(240, 90%, 10%);
+  color: hsl(240, 75%, 40%);
   text-decoration: underline;
 }
 main a:hover {
@@ -94,7 +102,7 @@ main a:active {
   text-decoration-style: dashed;
 }
 main a:visited {
-  color: hsl(240, 75%, 40%);
+  color: hsl(240, 90%, 10%);
   text-decoration: underline dotted;
 }
 
