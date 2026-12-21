@@ -12,7 +12,8 @@ header {
   justify-content: center;
   align-items: center;
   border: ridge 3px hsl(240, 95%, 0%);
-  color: hsl(60, 70%, 30%);
+  color: hsl(60, 100%, 15%);
+  font-size: 4rem;
   text-decoration: underline solid black;
   background-image: url("TrsFavicon.ico");
   background-repeat: repeat;
@@ -134,3 +135,8 @@ main a:visited {
   text-decoration: underline dotted;
 }
 
+/*Styling for table*/
+table {
+    border: 5px ridge hsl(240, 95%, 0%);
+    font-family: Arial, Helvetica, sans-serif;
+}
