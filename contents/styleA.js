@@ -15,9 +15,9 @@ const variables = () => {
     } else if (density <= 0 || speed <= 0 || weight <= 0) {
         throw new Error("All values must be positive.");
     } else {
-        density = density.Math.round(density * 10)/10; // Round to one decimal place
-        speed = speed.Math.round(speed * 10)/10; // Round to one decimal place
-        weight = weight.Math.round(weight * 10)/10; // Round to one decimal place
+        density = Math.round(density * 10)/10; // Round to one decimal place
+        speed = Math.round(speed * 10)/10; // Round to one decimal place
+        weight = Math.round(weight * 10)/10; // Round to one decimal place
         resultRoot.innerHTML = "You entered a valid value for density of " + density + " in vehicles per mile (veh/mi), speed of " + speed + " in miles per hour (mph), and weight of " + weight + " in pounds (lbs).";
     }
     }
