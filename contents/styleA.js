@@ -2,23 +2,38 @@
 //gathering data
 const respRoot = document.getElementById("respRoot");
 const resultRoot = document.getElementById("resultRoot");
-
+const resultSpeeds = document.getElementById("resultSpeeds");
+const resultFlowRate = document.getElementById("resultFlowRate");
 //Global variables used in other functions
-let density, speed, weight;
+let density, speed, weight, fps, mps, kph;
 
 const variables = () => {
-    const density = Number(window.prompt("Enter density in vehicles per mile (veh/mi):"));
-    const speed = Number(window.prompt("Enter speed in miles per hour (mph):"));
-    const weight = Number(window.prompt("Enter weight of vehicle in pounds (lbs):"));
-    if (typeof density !== "number" || typeof speed !== "number" || typeof weight !== "number") {
-        throw new Error("All values must be numbers.");
-    } else if (density <= 0 || speed <= 0 || weight <= 0) {
-        throw new Error("All values must be positive.");
+    const densityInput = Number(window.prompt("Enter density in vehicles per mile (veh/mi):"));
+    const speedInput = Number(window.prompt("Enter speed in miles per hour (mph):"));
+    const weightInput = Number(window.prompt("Enter weight of vehicle in pounds (lbs):"));
+    if (typeof densityInput !== "number" || typeof speedInput !== "number" || typeof weightInput !== "number") {
+        window.alert("Please enter valid numbers for density, speed, and weight.");
+    } else if (densityInput <= 0 || speedInput <= 0 || weightInput <= 0) {
+        window.alert("All values must be positive.");
     } else {
-        density = Math.round(density * 10)/10; // Round to one decimal place
-        speed = Math.round(speed * 10)/10; // Round to one decimal place
-        weight = Math.round(weight * 10)/10; // Round to one decimal place
-        resultRoot.innerHTML = "You entered a valid value for density of " + density + " in vehicles per mile (veh/mi), speed of " + speed + " in miles per hour (mph), and weight of " + weight + " in pounds (lbs).";
+        density = Math.round(densityInput * 10)/10; // Round to one decimal place
+        speed = Math.round(speedInput * 10)/10; // Round to one decimal place
+        weight = Math.round(weightInput * 10)/10; // Round to one decimal place
+        resultRoot.innerHTML = "You entered a valid value for density of " + density +
+        " in vehicles per mile (veh/mi), speed of " + speed + " in miles per hour (mph), and weight of " 
+        + weight + " in pounds (lbs).";
+    //function for speeds 
+       const fpsInpt = speed * 1.46667;
+       const mpsInpt = speed * 0.44704;
+       const kphInpt = speed * 1.60934;
+       fps = Math.round(fpsInpt * 100)/100; // Round to two decimal places
+       mps = Math.round(mpsInpt * 100)/100; // Round to two decimal places
+       kph = Math.round(kphInpt * 100)/100; // Round to two decimal places
+       resultSpeeds.innerHTML = "Feet per seccond: " +fps+ ", Meters per second: " +mps+ ", Kilometers per hour: " +kph;
+    //flow rate calculation 
+       const flowRateInpt = density * speed;
+       flowRate = Math.round(flowRateInpt * 10)/10; // Round to one decimal place
+       resultFlowRate.innerHTML = "The traffic flow rate: " + flowRate
     }
     }
     
@@ -44,23 +59,21 @@ const variables = () => {
 
 
  //Speed converstions
-
- const respSpeeds = document.getElementById("respSpeeds");
- const resultSpeeds = document.getElementById("resultSpeeds");
- 
- const ConvertS = (speed) => {
-    const fps = mph * 1.46667;
-    const mps = mph * 0.44704;
-    const kph = mph * 1.60934;
-    Math.round(fps * 100)/100; // Round to two decimal places
-    Math.round(mps * 100)/100; // Round to two decimal places
-    Math.round(kph * 100)/100; // Round to two decimal places
-    return {fps, mps, kph};
-    resultSpeeds.innerHTML = "The speed in feet per second (fps) is " + fps.toFixed(2) +
-     ", in meters per second (mps) is " + mps.toFixed(2) +
-     ", and in kilometers per hour (kph) is " + kph.toFixed(2) +
-     ".\nThis is for a speed of " + mph + " in miles per hour (mph).";
+ /*
+ const ConvertS = () => {
+    const fpsInpt = speed * 1.46667;
+    const mpsInpt = speed * 0.44704;
+    const kphInpt = speed * 1.60934;
+    Math.round(fpsInpt * 100)/100; // Round to two decimal places
+    Math.round(mpsInpt * 100)/100; // Round to two decimal places
+    Math.round(kphInpt * 100)/100; // Round to two decimal places
+    return {fpsInpt, mpsInpt, kphInpt};
+    resultSpeeds.innerHTML = "The speed in feet per second (fps) is " + fpsInpt.toFixed(2) +
+     ", in meters per second (mps) is " + mpsInpt.toFixed(2) +
+     ", and in kilometers per hour (kph) is " + kphInpt.toFixed(2) +
+     ".\nThis is for a speed of " + speed + " in miles per hour (mph).";
     }
  
 
  respSpeeds.addEventListener("click", ConvertS);
+ */

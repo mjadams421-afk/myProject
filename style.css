@@ -140,3 +140,8 @@ table {
     border: 5px ridge hsl(240, 95%, 0%);
     font-family: Arial, Helvetica, sans-serif;
 }
+table th, table td {
+    border: 3px groove hsl(240, 95%, 0%);
+    padding: 5px;
+    text-align: center;
+}

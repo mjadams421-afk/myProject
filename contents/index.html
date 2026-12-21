@@ -10,7 +10,7 @@
     <h1>Calculations</h1>
   </header>
   <main>
-    <h2>Use buttons below to perform calculations</h2>
+    <h2>Use button below to perform calculations</h2>
   <div class="cont">
    <div id="calcs">
      <h4>See table for results</h4>
@@ -18,14 +18,21 @@
      <table>
        <thead>
          <tr>
-           <th><button id="respRoot">First gather data</button></th>
-           <th><button id="respSpeeds">Get feet/sec, meters/sec & kilometers/hour from miles/hour</button></th>
+           <th><button id="respRoot">Gather data and calculate flow rate</button></th>
+           <th>Get feet/sec, meters/sec & kilometers/hour from miles/hour</th>
+           <th>Get Flow Rate in vehicles per hour (veh/hr)</th>
          </tr>
        </thead>
        <tbody>
          <tr>
+            <td>Verify data is correct</td>
+            <td>Speed conversions [Vmph X 1.47 = Vfps],[Vmph X 0.45 = Vmps],[Vmph X 1.61 = Vkph]</td>
+            <td>Flow rate calculation [Density X Speed]</td>
+         </tr>
+         <tr>
            <td><p id="resultRoot"></p></td>
            <td><p id="resultSpeeds"></p></td>
+           <td><p id="resultFlowRate"></p></td>
          </tr>
        </tbody>
      </table>
