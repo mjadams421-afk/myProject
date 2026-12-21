@@ -14,6 +14,8 @@ header {
   border: ridge 3px hsl(240, 95%, 0%);
   color: hsl(60, 70%, 30%);
   text-decoration: underline solid black;
+  background-image: url("TrsFavicon.ico");
+  background-repeat: repeat;
 }
 
 /*Grid layout for main content*/
@@ -49,7 +51,7 @@ main .cont article{
     grid-area: 1/1/span 1/ span 1;
     border: groove 3px hsl(240, 95%, 0%);
     color: hsl(240, 95%, 0%); 
-    background-color: hsl(240, 0%, 100%);
+    background-color: hsl(240, 30%, 80%);
 }
 
 main .cont nav {
