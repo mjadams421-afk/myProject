@@ -3,24 +3,24 @@
 const respRoot = document.getElementById("respRoot");
 const resultRoot = document.getElementById("resultRoot");
 const resultSpeeds = document.getElementById("resultSpeeds");
-const resultFlowRate = document.getElementById("resultFlowRate");
+const resultDensity = document.getElementById("resultDensity");
 //Global variables used in other functions
-let density, speed, weight, fps, mps, kph;
+let density, flowRate, speed, weight, fps, mps, kph;
 
 const variables = () => {
-    const densityInput = Number(window.prompt("Enter density in vehicles per mile (veh/mi):"));
+    const flowRateInput = Number(window.prompt("Enter flow rate in vehicles per hour (veh/hr):"));
     const speedInput = Number(window.prompt("Enter speed in miles per hour (mph):"));
     const weightInput = Number(window.prompt("Enter weight of vehicle in pounds (lbs):"));
-    if (typeof densityInput !== "number" || typeof speedInput !== "number" || typeof weightInput !== "number") {
-        window.alert("Please enter valid numbers for density, speed, and weight.");
-    } else if (densityInput <= 0 || speedInput <= 0 || weightInput <= 0) {
+    if (typeof flowRateInput !== "number" || typeof speedInput !== "number" || typeof weightInput !== "number") {
+        window.alert("Please enter valid numbers for flow rate, speed, and weight.");
+    } else if (flowRateInput <= 0 || speedInput <= 0 || weightInput <= 0) {
         window.alert("All values must be positive.");
     } else {
-        density = Math.round(densityInput * 10)/10; // Round to one decimal place
+        flowRate = Math.round(flowRateInput * 10)/10; // Round to one decimal place
         speed = Math.round(speedInput * 10)/10; // Round to one decimal place
         weight = Math.round(weightInput * 10)/10; // Round to one decimal place
-        resultRoot.innerHTML = "You entered a valid value for density of " + density +
-        " in vehicles per mile (veh/mi), speed of " + speed + " in miles per hour (mph), and weight of " 
+        resultRoot.innerHTML = "You entered a valid value for flow rate of " + flowRate +
+        " in vehicles per hour (veh/hr), speed of " + speed + " in miles per hour (mph), and weight of " 
         + weight + " in pounds (lbs).";
     //function for speeds 
        const fpsInpt = speed * 1.46667;
@@ -29,11 +29,11 @@ const variables = () => {
        fps = Math.round(fpsInpt * 100)/100; // Round to two decimal places
        mps = Math.round(mpsInpt * 100)/100; // Round to two decimal places
        kph = Math.round(kphInpt * 100)/100; // Round to two decimal places
-       resultSpeeds.innerHTML = "Feet per seccond: " +fps+ ", Meters per second: " +mps+ ", Kilometers per hour: " +kph;
+       resultSpeeds.innerHTML = "Feet per seccond: " +fps+ " feet/sec, Meters per second: " +mps+ " m/s, Kilometers per hour: " +kph+ " km/h";
     //flow rate calculation 
-       const flowRateInpt = density * speed;
-       flowRate = Math.round(flowRateInpt * 10)/10; // Round to one decimal place
-       resultFlowRate.innerHTML = "The traffic flow rate: " + flowRate
+       const densityVal = flowRate / speed;
+       density = Math.round(densityVal * 10)/10; // Round to one decimal place
+       resultDensity.innerHTML = "The traffic density: " + density + " in vehicles per mile (veh/mi).";
     }
     }
     
