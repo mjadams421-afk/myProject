@@ -2,6 +2,7 @@
 //gathering data
 const respRoot = document.getElementById("respRoot");
 const resultRoot = document.getElementById("resultRoot");
+const resultRoot2 = document.getElementById("resultRoot2");
 const resultSpeeds = document.getElementById("resultSpeeds");
 const resultDensity = document.getElementById("resultDensity");
 //Global variables used in other functions
@@ -33,8 +34,9 @@ const variables = () => {
     //flow rate calculation 
        const densityVal = flowRate / speed;
        density = Math.round(densityVal * 10)/10; // Round to one decimal place
-       resultDensity.innerHTML = "The traffic density: " + density + " in vehicles per mile (veh/mi).";
+       resultDensity.innerHTML = "The traffic density: " + density + " vehicles per mile (veh/mi).";
     }
+    resultRoot2.innerHTML = "Check to make sure your data gathered is accurate and makes sense, given the time of day, weather, traffic demand, etc.."
     }
     
 
