@@ -2,12 +2,13 @@
 //gathering data
 const respRoot = document.getElementById("respRoot");
 const resultRoot = document.getElementById("resultRoot");
-const resultRoot2 = document.getElementById("resultRoot2");
 const resultSpeeds = document.getElementById("resultSpeeds");
 const resultDensity = document.getElementById("resultDensity");
+const resultGpSp = document.getElementById("resultGpSp");
 const LOSResults = document.getElementById("LOSResults");
+const SSDResults = document.getElementById("SSDResults");
 //Global variables used in other functions
-let density, flowRate, speed, weight, fps, mps, kph, LOS;
+let density, flowRate, speed, weight, fps, mps, kph, LOS, spacing;
 
 const variables = () => {
     const flowRateInput = Number(window.prompt("Enter flow rate in vehicles per hour per lane (veh/hr/lane):"));
@@ -24,7 +25,6 @@ const variables = () => {
         resultRoot.innerHTML = "You entered a valid value for flow rate of " + flowRate +
         " in vehicles per hour per lane (veh/hr/lane), speed of " + speed + " in miles per hour (mph), and weight of " 
         + weight + " in pounds (lbs).";
-        resultRoot2.innerHTML = "Check to make sure your data gathered is accurate and makes sense, given the time of day, weather, traffic demand, etc.."
     //values for speeds 
        const fpsInpt = speed * 1.46667;
        const mpsInpt = speed * 0.44704;
@@ -33,10 +33,16 @@ const variables = () => {
        mps = Math.round(mpsInpt * 100)/100; // Round to two decimal places
        kph = Math.round(kphInpt * 100)/100; // Round to two decimal places
        resultSpeeds.innerHTML = "Feet per seccond: " +fps+ " feet/sec, Meters per second: " +mps+ " m/s, Kilometers per hour: " +kph+ " km/h";
-    //flow rate calculation 
+    //Density calculation 
        const densityVal = flowRate / speed;
        density = Math.round(densityVal * 10)/10; // Round to one decimal place
        resultDensity.innerHTML = "The traffic density: " + density + " vehicles per mile per lane (veh/mi/lane).";
+    //Gap and Space calculation
+       const spacingVal = 5280 / density;
+       const gapVal = 3600 / flowRate;
+       const spacing = Math.round(spacingVal * 10)/10;  
+       const gap = Math.round(gapVal *10)/10;
+       resultGpSp.innerHTML = "The average spacing between vehicles is: " + spacing + " feet, and the average gap between vehicles is: " + gap + " seconds.";
     //LOS calculation
        if (density <= 11) {
         LOS = "A";
@@ -51,9 +57,13 @@ const variables = () => {
     } else {
         LOS = "F";
     }
-    LOSResults.innerHTML = "The Level of Service (LOS) is: " + LOS;
-    resultRoot2.innerHTML = "Check to make sure your data gathered is accurate and makes sense, given the time of day, weather, traffic demand, etc.."
+    LOSResults.innerHTML = "The Level of Service (LOS) is: " + LOS + " for a density of " + density + " vehicles per mile per lane (veh/mi/lane).";
     }
+    //SSD calculation
+    const SSDVal = (1.47 * speed * 2.5) + ((1.075*(speed * speed)) / 11.2);
+    const SSD = Math.round(SSDVal * 10)/10; // Round to one decimal place
+    SSDResults.innerHTML = "The Stopping Sight Distance (SSD) is: " + SSD + " feet for a speed of " + speed + " miles per hour (mph)."
+    "This must be checked with the spacing of " + spacing + " feet to ensure that the " + SSD + " is less than the spacing between vehicles.";
    }
     
 
