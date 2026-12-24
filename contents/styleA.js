@@ -54,6 +54,7 @@ const variables = () => {
     LOSResults.innerHTML = "The Level of Service (LOS) is: " + LOS;
     resultRoot2.innerHTML = "Check to make sure your data gathered is accurate and makes sense, given the time of day, weather, traffic demand, etc.."
     }
+   }
     
 
  respRoot.addEventListener("click", variables);
