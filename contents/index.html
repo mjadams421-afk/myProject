@@ -18,21 +18,26 @@
      <table>
        <thead>
          <tr>
-           <th><button id="respRoot">Gather data and calculate flow rate</button></th>
-           <th>Get feet/sec, meters/sec & kilometers/hour from miles/hour</th>
-           <th>Get Flow Rate in vehicles per hour (veh/hr)</th>
+           <th><button id="respRoot">Gather data and calculate traffic parameters</button></th>
+           <th>Make sure vehicles are a Passenger Car Equivalent (PCE)</th>
+           <th>Make sure flow rate is during the peak hour</th>
          </tr>
        </thead>
        <tbody>
          <tr>
             <td>Verify data is correct</td>
             <td>Speed conversions [Vmph X 1.47 = Vfps],[Vmph X 0.45 = Vmps],[Vmph X 1.61 = Vkph]</td>
-            <td>Density is [flowRate / Speed] <em>Gather in 15min intervals</em></td>
+            <td>Density is [flowRate / Speed] <em>Gathered in 15min intervals</em></td>
          </tr>
          <tr id="DataResA">
            <td><p id="resultRoot"></p></td>
            <td><p id="resultSpeeds"></p></td>
            <td><p id="resultDensity"></p></td>
+         </tr>
+         <tr>
+            <td>Gap = [3600 / Flow Rate] and Space = [5280 / Density] calculations</td>
+            <td>Level of Service (LOS) based on density</td>
+            <td>(SSD) using speed 2.5s reaction time and 11.2 ft/s² deceleration</td>
          </tr>
          <tr id="DataResB">
            <td><p id="resultGpSp"></p></td>

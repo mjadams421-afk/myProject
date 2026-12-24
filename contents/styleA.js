@@ -62,8 +62,7 @@ const variables = () => {
     //SSD calculation
     const SSDVal = (1.47 * speed * 2.5) + ((1.075*(speed * speed)) / 11.2);
     const SSD = Math.round(SSDVal * 10)/10; // Round to one decimal place
-    SSDResults.innerHTML = "The Stopping Sight Distance (SSD) is: " + SSD + " feet for a speed of " + speed + " miles per hour (mph)."
-    "This must be checked with the spacing of " + spacing + " feet to ensure that the " + SSD + " is less than the spacing between vehicles.";
+    SSDResults.innerHTML = "(SSD)  on level ground is: " + SSD + " feet for a speed of " + speed + " miles per hour (mph). This must be checked with the spacing of " + spacing + " feet to ensure that the " + SSD + " is less than the spacing between vehicles.";
    }
     
 
