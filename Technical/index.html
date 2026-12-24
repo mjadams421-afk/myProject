@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Technical Information</title>
+  <link rel ="stylesheet" type="text/css" href="styleTech.css"/>
+</head>
+   
+<article>
+  <h1>Electromechanical</h1>
+  <!--Electron Science-->
+  <divA id="electron">
+  <h2><strong>Electron Science</strong></h2>
+  <P>An <strong><a href="https://www.britannica.com/science/electron" target="_blank"> electron</a></strong> is a negatively charged subatomic particle.
+  An atom with more or less electrons needed to be balanced is called an Ion. An Ion atom 
+  will move elctrons/atoms to be balanced again. Electrons in a free state with no pull of a Proton are called Plasma Electrons.</P>
+  <p>Subatomic particles are too small to count individually, so for simplicity <strong>1 coulomb [C] = 6.242X10^18 electrostatic unit [esu]</strong>.</p>
+ </divA>
+ <!--Electrical Power-->
+ <divB id="power">
+  <h2><strong>Electrical Power</strong></h2>
+  <p>Uderstanding Electrical power needs to be broken up into several steps: </p>
+  <ol>
+   <li>Knowing the difference between <a href="https://www.ecoflow.com/us/blog/ac-vs-dc-current" target="_blank"> AC vc. DC Current</a> is essential. 
+   Simply put AC current has a changing polarity [changing direction] over time causing a current [e.x. generator]. While 
+   DC current has a constant polarity [one direction] over time causing a current [e.x. battery].</li>
+   <li>Knowing the fundamental equations is critical to analysing a circuit. The most basic is finding the resistive force of a circuit
+   in OHM's: <strong><a href="https://courses.lumenlearning.com/suny-physics/chapter/20-3-resistance-and-resistivity/" target="_blank"> R = [p x l]/ A </a></strong>. After
+   that the most common equation is OHM's law for finding voltage: <strong><a href="https://www.allaboutcircuits.com/textbook/direct-current/chpt-2/voltage-current-resistance-relate/" target="_blank"> 
+   V = I x R </a></strong>. The last fundamental equation is calculating power from Joule's law: <strong><a href="https://www.britannica.com/science/Joules-law" target="_blank"> P = I x V <em>or</em> P = I^2 x R</a></strong> <em> .7457 KW/HP </em> </li>
+   <li>Next step is knowing the difference between a <a href ="https://www.allaboutcircuits.com/textbook/direct-current/chpt-5/what-are-series-and-parallel-circuits/" target="_blank"> <strong> Simple circuit</strong> and a <strong>Parallel circuit:</strong></a>
+   A <strong>Simple circuit</strong> <a href="https://www.allaboutcircuits.com/textbook/direct-current/chpt-5/simple-series-circuits/" target="_blank"> has voltage equivalent be adding voltage and Resistnace is added to an equivalent resistive force </a><strong> Ve = I x Re </strong>. 
+   For this reason a voltage divider can be used to measure resistance <strong> V2 = V x [R2 / [R2 + R1]] </strong>. A <strong>Parallel circuit</strong> <a href="https://www.allaboutcircuits.com/textbook/direct-current/chpt-5/simple-parallel-circuits/" target="_blank"> have a current equivalent by adding current and resistance equivalent by adding conductive </a><strong> V = Ie x Re</strong>. 
+   For this reason a current divider can be used to measure resistance <strong> I2 = I x [R1 / [R1 + R2]]</strong>. </li>
+   <li> Afterwards it is impotrant to know about <a href="https://www.allaboutcircuits.com/textbook/alternating-current/chpt-5/review-of-r-x-and-z/" target="_blank"><strong> Impedance [Z], Resistance [R] & Reactance [X]: </strong></a>
+   These terms are used for AC circuits. The phase anlge of a <em> Sine wave </em> is found to determine effiencey <strong>X = Z x sin[phi]</strong>. Impedance and Resistance is found the same way in a <a href="https://www.allaboutcircuits.com/textbook/alternating-current/chpt-5/series-r-l-and-c/" target="_blank"> Simple circuit </a>
+   and a <a href="https://www.allaboutcircuits.com/textbook/alternating-current/chpt-5/parallel-r-l-and-c/" target="_blank"> Parallel circuit </a>. </li>
+  </ol>
+ </divB>
+ <divC id="machines">
+  <h2><strong>Electrical Machines</strong></h2>
+  <p>Knowing how common electrical machines work is important knowledge when analyzing a system.</p>
+  <li>
+   <ul>
+    <strong><a href="https://www.maddox.com/electrical-transformers" target="_blank">Transformer:</a></strong> a machine that uses coils arround 2 magnetically permeable cores. 
+    The number of windings on the first core[primary-Np] and second core[secondary-Ns] determines how the transformer changes the voltage. A step up in voltage means 
+    Np less than Ns then voltage increases and is a step up. It is assumed power is conserved from Np to Ns as P=IV. Therefore a step up transformer 
+    will have and increase in voltage with a decrease in current [common transformer going to a building].
+   </ul>
+   <ul>
+    <strong><a href="https://www.sciencedirect.com/topics/engineering/three-phase-generator" target="_blank">Polyphase Generator</a></strong> is usually a 3 stage generator that has 
+    <a href="https://genserveinc.com/2022/08/10/pros-and-cons-of-3-phase-vs-single-phase-generators/" target="_blank">3 sinusoidal voltage signals</a> seperated 120^. 3 phase generators allow 
+    smaller conductors than 1 phase of the same power output. They are also more efficent and output a more uniform torque. 
+    The <a href="https://testbook.com/electrical-engineering/torque-speed-characteristics-of-induction-motor" target="_blank">Torque vs Speed</a> of a generator is governed by important elements. 
+    <em>Breakaway tourque</em> is the torque needed to come out of static rest. <em>Pull up torque</em> is the torque needed to accelerate from start up. <em>Breakdown Torque</em> is the torque 
+    value that causes the engine to stall out [important when accelerating to synchrouns speed]. The <em> Full Load torque</em> occurs at a low steady state toruq value; this occurs a synchrouns speed. 
+    Synchronous speed occurs at n[rpm] = 120*f[Hz]/P[# of magnetic poles]. 
+   </ul>
+  </li>
+ </divC>
+ <divD id="key"> 
+ <h2><strong> Key Design Conditions </strong></h2>
+  <h4>Right-of-way</h4>
+  <ul>
+    <li> 30' - 50' from edge of travel line</li>
+    <li> Not impact any other utilities like drainage</li>
+    <li> Be deep enough to prevent a subsurface survey b/c of post and barrier depth</li>
+    <li> Not be located under pavement or in medians</li>
+    <li> Not comprimise sight clearence of bridge load rating</li>
+    <li> Whenever possible avoid alternatives which require utility facility relocation</li>
+    <li> Always give ample prior notice before utility work</li>
+  </ul>
+   <h4> Highway Lighting</h4>
+    <ul>
+      <li> Use the appropriate lamp size for the mounting height</li>
+      <li> Luminaire spacing is found through an equation using variables for lamp lumens, road utilization, roadway width, etc.</li>
+      <li> Use breakaway transformers base unless in high pedestrian urban area or base is shielded</li>
+      <li> Aviod placing poles near a gore, underpasses, or signs; in order to prevent shadowing effect</li>
+      <li> If primary power source is insufficent then use a transformer to step up voltage</li>
+      <li> Wire, Conduit, Pullboxes, Junction Boxes and Photoelectric Control shouls all be accounted for</li>
+      <li> The lighting report should include all hardware, lighting area, luminare & pole locations, voltage w/ wiring details, pole foundation and roadside cutt/fill lines</li>
+    </ul>
+ </divD>
+ 
+ <h1>Drainage</h1>
+ <!--Drainage-->
+ <divA id="hydrology">
+ <h2><strong>Hydrology</strong></h2>
+ <p><a href="https://www.usgs.gov/water-science-school/science/what-hydrology" target="_blank">Hydrology</a>
+ is the science of water moving in an enviroment [water cycle, rivers, streams, etc.]. 
+ The flow of water over a watershed can reach a point of
+ peak discharge where the maximum flow is occuring in a point in time. A graph called a 
+ Hydrograph is used to determine this point in time from a watershed area.
+ </p>
+ <p> Rainfall is an important part in the water cycle and in drainage. Rainfall is measured in inches per hour <em>[in/hr]</em>
+ A Hyetograph measures the point in time where rainfall is the most intense. Flow of water 
+ over a paved surface past 300' will become a channel flow. From a channel flow you can calculate velicty in feet/seccond over pavement by
+ [V=20.3282 X sqrt(<em>slope as a decimal</em>)]. The time of channel flow is time[secconds] = distance[feet]/velocity[feet/seccond].
+ The time or time of concentration can be used to contruct the point in time of peak flow in a hydrograph. <em>Time of concentration should be at 6 minutes as a min.</em> </p>
+ <p>
+  The <a href="https://www.lmnoeng.com/Hydrology/rational.php" target="_blank">Rational Equation</a> is a very simple equation used to find 
+  the peak discharge in a watershed up to 200 acres. The simple equation is used as a basis for more complex equations and 
+  more complex drainage systems.
+ </p>
+ </divA>
+ <divB id="mechanics">
+ <h2><strong>Fluid Mechanics</strong></h2>
+  <P> <a href="https://eng.libretexts.org/Bookshelves/Civil_Engineering/Fluid_Mechanics_(Bar-Meir)/00%3A_Introduction/1.1%3A_What_is_Fluid_Mechanics%3F" target="_blank">Fluid Mechanics</a> is the study of fluids 
+  under static and dynamic forces. This is a very large topic and is broken up into two major sections <a href="https://eng.libretexts.org/Bookshelves/Introductory_Engineering/EGR_1010%3A_Introduction_to_Engineering_for_Engineers_and_Scientists/14%3A_Fundamentals_of_Engineering/14.11%3A_Mechanics/14.11.03%3A_Hydraulics/14.11.3.01%3A_Hydrostatics" target="_blank">Hydrostatics [not in motion]</a>
+  and <a href="https://eng.libretexts.org/Bookshelves/Civil_Engineering/All_Things_Flow_-_Fluid_Mechanics_for_the_Natural_Sciences_(Smyth)/06%3A_Fluid_Dynamics" target="_blank">Fluid Dynamics [fluid motion]</a>. 
+  A knowledge of all Fluid Mechanics is important when analyzing drainage. </P>
+  <p> There are a few very important concepts in Fluid Mechanics related to drainage. <strong><a href="https://www.sciencedirect.com/topics/engineering/hydraulic-radius" target="_blank">Hydraulic radius</a></strong> is the ratio of the 
+  area in flow due to adhesion and friction of the water to a wetted surface R=A[ft^2]/P[ft]. This is important for finding mean velocity in 
+  a channel which is used to find flow rate Q=V[ft/sec] X A[ft^2]. <strong>Uniform Flow</strong> is used because water is incompressible, therefore flow rate at one end 
+  of a system equalls the flow rate at the other end Q1 is Q2. From the uniformity equation comes the <a href="https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_(OpenStax)/Book%3A_University_Physics_I_-_Mechanics_Sound_Oscillations_and_Waves_(OpenStax)/14%3A_Fluid_Mechanics/14.08%3A_Bernoullis_Equation" target="_blank">Bernoulli's Equation</a> which states that 
+  energy is conserved and the equation can be used to find change in pressure, elevation, speed, etc. From Bernoulli we can use the <a href="https://geo.libretexts.org/Bookshelves/Sedimentology/Introduction_to_Fluid_Motions_and_Sediment_Transport_(Southard)/05%3A_Open-Channel_Flow/5.04%3A_Energy_in_Open-Channel_Flow" target="_blank">Specific Energy diagram</a> to determine if the flow is 
+  subcritical or supercritical. Generally we would want slightly subcritical because to flow is more stable and less 
+  likely to cause erosion from high velocity at the surface of a wetted perimiter. Lastly there is the <stong><a href="https://blog.fluidflowinfo.com/friction-losses-and-the-reynolds-number/" target="_blank">Friction Factor</a> which is uses Reynolds nomber to determine if the 
+  flow is laminar or turbulent. If the mean veolicty and the wetted surface area is high a flow can become turbulant. A turbulant flow is much harder to 
+  calculate the friction and is thus very non efficent. From the calculated friction you can use <a href="https://www.sciencedirect.com/topics/engineering/hydraulic-grade-line" target="_blank">Energy Grade Line</a> to calculate loss from friction. Friction loss 
+  will be due to a lower Specific energy from the other end of a pipe. Specific energy is the depth of flow d[ft] and mean velocity V[ft/s]. Channel elevation Z[ft] is included in the total headloss hL[ft], but is not a headloss dut to friction. 
+  </divB>
+  <divC id="design">
+  <h2><strong>Drainage Design</strong></h2>
+  <p> There are a lot of analysis tools for studying water as a resource. 
+  The amount of information can quickly become overwhelming to the point where a 
+  water resource specialist is unable to come to a decision. 
+  </p>
+  <p> A designer can follow these important areas to narrow down their decision. <strong> Lower the fluid velocity when possible</strong>. <em>Think 
+  of high velicty as high blood pressure</em>. High velocity causes damage to the pipe/channel material and the enviroment from erosion & deterioration. 
+  To prevent this designers should consider the min. slope of 0.5% and min. speed of 2-4[ft/s] to achieve <em>self cleansing</em>. <strong>Know the locations history and environment</strong>. Every location 
+  is different. Some areas will have more rainfall, more acid in their water, more snowfall, different soil, different temperatures etc. These differences in location 
+  will affect the erosion and deterioration rates differently. A designer should choose materials, structures and pumps knowing when they should be maintenced based on the locations history and environment.
+  <strong> Know the locations usage of water.</strong> Based on a specific location the people may use water differently. In a desert they would need a resevoir, and depending if there is farms or not 
+  they may need more water than is needed just for the population. In a developed forest area they would need a lot of drainage to stop flooding that would prevent 
+  access or mobility. In an area with little popultation and little transit travel a designer may decide to use simple drainage methods like stone filling to minimize maitnence because anauall flooding is permisable.    
+  </p>
+  </divC>
+
+ <h1>Pavement</h1>
+ <!--Pavement-->
+ <divA id="Physics">
+<h2><strong>Physics of Pavement</strong></h2>
+<P> It is an important part of pavement design to study the 
+relationship between friction forces and pavement. </P>
+<p> Friction forces are dircetly affected by the microtexture of the pavement surface. 
+A microtexture are particle sizes up to 0.5mm and are used to determine the particles adhesion 
+to a vehicles tires. A macrotexture is .5 t0 50mm particles and is used to determine the deformation 
+of the tire onto the pavement. <a href="https://www.intrans.iastate.edu/wp-content/uploads/2021/04/Pavement-Texture-tech-brief_8-pager.pdf" target="_blank">Pavement Texture</a> 
+is the combination of micro and macro texture and is used to determine the friction forces between a tire and pavement.
+</p>
+<p>
+ <strong>The pavement itself deteroiates over time through both enviromental and travel affects:</strong>
+</p>
+
+ <ul>
+ <li><strong>Travel affects...</strong></li>
+ <li>Polishing: Surface becomes smoother over time from heavy traffic, reducing friction. <em>Limit affect 
+ by using larger aggregate sizes in the pavement mix, which can help maintain surface roughness and improve friction.
+ </em></li>
+ <li>Pumping: Water trapped under top layer is forced out through cacks and joints from heavy traffic; this causes 
+ potholes and rougher surfaces making travel unfase. <em> Use roadside drainage where there are roadside cut lines. Analyzing road for 
+ proper drainage from periodic storms is also valuable.</em>
+ </li>
+ <li>Alligator cracking: Is caused by fatigue of the pavement top layer; the top layer is slowly crushed by heavy traffic thourgh alligator type cracks. 
+ <em> Prevention is similar to poishing where larger aggregate sizes would strengthen th pavement top layer.</em>
+ </li>
+ <li>Rutting: Complex situation where overall flexable pavement strengh is weakening causing wheel path rutts; This could be from 
+ drainage issues, overall pavement strength or too many oversized vehicles. <em> The pavement would have to be re-analyzed to see what specific actions
+ need to be taken. </em> </li>
+ <li><strong>Generally Fatigue and permeable cracking can be reduced by using a dense aggregate mix.</strong></li>
+ </ul>
+
+ <ul>
+ <li><strong>Environmental affects..</strong></li>
+ <li>Cold Cracking: When extreme cold temperatures cause the pavement to contract and crack; cracking is usually perpendicular to the centerline. 
+ <em> Fighting against brittle cracking is done by seal coating pavement with rubberized materials and using rubberized binders.</em> 
+ </li>
+ <li>Flushing: When extreme hot temperatures cause the binder expands and rises to the surface; this creates a slick surface with reduced friction. 
+ <em> Immediate solution is to blot the areas of bleeding with sand. Long term solution is to mill the surafce to restore the proper texture and friction.</em>
+ </li>
+ <li><strong>Generally environmental cracking can be reduced by having low viscosity binders and high 
+ AC content in the pavement mix.
+ </strong></li>
+ </ul>
+
+
+</divA>
+
+
+ </article>
+
+ </html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
