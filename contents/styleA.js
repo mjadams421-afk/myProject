@@ -5,11 +5,12 @@ const resultRoot = document.getElementById("resultRoot");
 const resultRoot2 = document.getElementById("resultRoot2");
 const resultSpeeds = document.getElementById("resultSpeeds");
 const resultDensity = document.getElementById("resultDensity");
+const LOSResults = document.getElementById("LOSResults");
 //Global variables used in other functions
-let density, flowRate, speed, weight, fps, mps, kph;
+let density, flowRate, speed, weight, fps, mps, kph, LOS;
 
 const variables = () => {
-    const flowRateInput = Number(window.prompt("Enter flow rate in vehicles per hour (veh/hr):"));
+    const flowRateInput = Number(window.prompt("Enter flow rate in vehicles per hour per lane (veh/hr/lane):"));
     const speedInput = Number(window.prompt("Enter speed in miles per hour (mph):"));
     const weightInput = Number(window.prompt("Enter weight of vehicle in pounds (lbs):"));
     if (typeof flowRateInput !== "number" || typeof speedInput !== "number" || typeof weightInput !== "number") {
@@ -21,9 +22,10 @@ const variables = () => {
         speed = Math.round(speedInput * 10)/10; // Round to one decimal place
         weight = Math.round(weightInput * 10)/10; // Round to one decimal place
         resultRoot.innerHTML = "You entered a valid value for flow rate of " + flowRate +
-        " in vehicles per hour (veh/hr), speed of " + speed + " in miles per hour (mph), and weight of " 
+        " in vehicles per hour per lane (veh/hr/lane), speed of " + speed + " in miles per hour (mph), and weight of " 
         + weight + " in pounds (lbs).";
-    //function for speeds 
+        resultRoot2.innerHTML = "Check to make sure your data gathered is accurate and makes sense, given the time of day, weather, traffic demand, etc.."
+    //values for speeds 
        const fpsInpt = speed * 1.46667;
        const mpsInpt = speed * 0.44704;
        const kphInpt = speed * 1.60934;
@@ -34,8 +36,22 @@ const variables = () => {
     //flow rate calculation 
        const densityVal = flowRate / speed;
        density = Math.round(densityVal * 10)/10; // Round to one decimal place
-       resultDensity.innerHTML = "The traffic density: " + density + " vehicles per mile (veh/mi).";
+       resultDensity.innerHTML = "The traffic density: " + density + " vehicles per mile per lane (veh/mi/lane).";
+    //LOS calculation
+       if (density <= 11) {
+        LOS = "A";
+    } else if (density <= 18) {
+        LOS = "B";
+    } else if (density <= 26) {
+        LOS = "C";
+    } else if (density <= 35) {
+        LOS = "D";
+    } else if (density <= 45) {
+        LOS = "E";
+    } else {
+        LOS = "F";
     }
+    LOSResults.innerHTML = "The Level of Service (LOS) is: " + LOS;
     resultRoot2.innerHTML = "Check to make sure your data gathered is accurate and makes sense, given the time of day, weather, traffic demand, etc.."
     }
     
