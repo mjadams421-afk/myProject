@@ -1,0 +1,108 @@
+
+
+
+/*figure animation*/
+figdes  {
+ display: inline-flex;
+ width: 100%;
+ font-size: 2rem;
+ height: auto;
+ position: sticky;
+ top: 0px;
+ z-index: 5; 
+ background-color: darkgray
+}
+
+figdes #left {
+ position: relative;
+ left: 0%;
+}
+figdes #right {
+ position: relative;
+ left: 80%;
+}
+
+figureA, figureAB, figureB, figureBC, 
+figureC, figureCA, figureD, figureF, figureG {
+ display: flex;
+ font-size: 1.5rem; 
+ font-family:Verdana, Geneva, Tahoma, sans-serif;
+ width: 100%;
+ height: auto;
+ border: 2px double black;
+ position: relative;
+ z-index: 3;
+ background-color: lightgrey;
+}
+figureA .truck {
+ position: relative;
+ left: 0%;
+ transition: left 15s ease-in 20ms;
+}
+figureA .truck:active {
+ left: 80%;
+}
+figureAB .car {
+ position: relative;
+ left: 0%;
+ transition: left 7s ease-in 20ms;
+}
+figureAB .car:active {
+ left: 80%;
+}
+figureB .sports {
+ position: relative;
+ left: 0%;
+ transition: left 4.5s ease-in 20ms;
+}
+figureB .sports:active {
+ left: 80%;
+}
+figureBC .cheetah {
+ position: relative;
+ left: 0%;
+ transition: left 3s ease-in 20ms;
+}
+figureBC .cheetah:active {
+ left: 80%;
+}
+figureC .high {
+ position: relative;
+ left: 0%;
+ transition: left 2.5s ease-in 20ms;
+}
+figureC .high:active {
+ left: 80%;
+}
+figureCA .pro {
+ position: relative;
+ left: 0%;
+ transition: left 1s ease-in 20ms;
+}
+figureCA .pro:active {
+ left: 80%;
+}
+figureD .top {
+ position: relative;
+ left: 0%;
+ transition: 500ms ease-in 20ms;
+}
+figureD .top:active {
+ left: 80%;
+}
+figureF .BMissle {
+ position: relative;
+ left: 0%;
+ transition: left 200ms ease-in 20ms;
+}
+figureF .BMissle:active {
+ left: 80%;
+}
+figureG .ABMissle {
+ position: relative;
+ left: 0%;
+ transition: left 20ms ease-in 20ms;
+}
+figureG .ABMissle:active {
+ left: 80%;
+}
