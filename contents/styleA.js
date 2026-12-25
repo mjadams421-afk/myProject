@@ -21,7 +21,6 @@ const variables = () => {
     } else {
         flowRate = Math.round(flowRateInput * 10)/10; // Round to one decimal place
         speed = Math.round(speedInput * 10)/10; // Round to one decimal place
-        weight = Math.round(weightInput * 10)/10; // Round to one decimal place
         resultRoot.innerHTML = "You entered a valid value for flow rate of " + flowRate +
         " in vehicles per hour per lane (veh/hr/lane), speed of " + speed + " in miles per hour (mph), and weight of " 
         + weight + " in pounds (lbs).";
@@ -68,40 +67,3 @@ const variables = () => {
 
  respRoot.addEventListener("click", variables);
  
-//flow rate calculation
-
-/* const flowRate = density * speed;
-    Math.round(flowRate * 10)/10; // Round to one decimal place
-    return flowRate;
-    // Display the result in the HTML
-    resultA.innerHTML = "The traffic flow rate is " + flowRate +
-     " in vehicles per hour (veh/hr).\nThis is for a density of "
-      + density + " in vehicles per mile (veh/mi) and a speed of " + speed + " in miles per hour (mph).";
-   */     
-    
-
-
-
-
-
-
-
- //Speed converstions
- /*
- const ConvertS = () => {
-    const fpsInpt = speed * 1.46667;
-    const mpsInpt = speed * 0.44704;
-    const kphInpt = speed * 1.60934;
-    Math.round(fpsInpt * 100)/100; // Round to two decimal places
-    Math.round(mpsInpt * 100)/100; // Round to two decimal places
-    Math.round(kphInpt * 100)/100; // Round to two decimal places
-    return {fpsInpt, mpsInpt, kphInpt};
-    resultSpeeds.innerHTML = "The speed in feet per second (fps) is " + fpsInpt.toFixed(2) +
-     ", in meters per second (mps) is " + mpsInpt.toFixed(2) +
-     ", and in kilometers per hour (kph) is " + kphInpt.toFixed(2) +
-     ".\nThis is for a speed of " + speed + " in miles per hour (mph).";
-    }
- 
-
- respSpeeds.addEventListener("click", ConvertS);
- */

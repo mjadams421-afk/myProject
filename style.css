@@ -144,6 +144,7 @@ table th, table td {
     border: 3px groove hsl(240, 95%, 0%);
     padding: 5px;
     text-align: center;
+    
 }
 
 table #DataResA, table #DataResB {
