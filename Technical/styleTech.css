@@ -8,12 +8,20 @@ header {
     width: 100%;
     height: auto;
     text-decoration: underline;
-    color: hsl(60, 90%, 5%);
+    color: hsl(60, 100%, 40%);
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Times New Roman', Times, serif;
     font-size: 3rem;
     background-image: url("TechnicalFavicon.ico");
     background-repeat: repeat;
-    border: ridge hsl(60, 90%, 5%) 5px;
+    border: 5px ridge hsl(60, 90%, 5%)
 }
+
+ nav {
+  border: 5px groove hsl(60, 90%, 5%)
+ }
 
 article a {
     font-size: 1.2rem;
@@ -33,4 +41,9 @@ article a:active {
 article a:visited {
   color: hsl(240, 90%, 10%);
   text-decoration: underline dotted;
+}
+
+article #mTop {
+   text-align: right;
+   font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
 }
