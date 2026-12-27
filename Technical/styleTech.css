@@ -8,11 +8,11 @@ header {
     width: 100%;
     height: auto;
     text-decoration: underline;
-    color: hsl(60, 100%, 40%);
+    color: hsl(0, 100%, 50%);
     text-align: center;
     justify-content: center;
     align-items: center;
-    font-family: 'Times New Roman', Times, serif;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
     font-size: 3rem;
     background-image: url("TechnicalFavicon.ico");
     background-repeat: repeat;
@@ -20,7 +20,11 @@ header {
 }
 
  nav {
-  border: 5px groove hsl(60, 90%, 5%)
+  border: 5px groove hsl(60, 90%, 5%);
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: auto;
  }
 
 article a {

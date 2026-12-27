@@ -1,5 +1,24 @@
+html {
+  background-color: hsl(240,20%,70%);
+  font-size: 16px;
+}
 
+header {
+    background-image: url("Gamefavicon.ico");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: hsl(240,85%,10%);
+    text-align: center;
+    text-decoration: underline;
+}
 
+article navDes {
+    background-color: hsl(240,20%,80%);
+    text-align: center;
+    color: hsl(240,85%,5%);
+    font-size: 2rem;
+}
 
 /*figure animation*/
 figdes  {
@@ -10,7 +29,10 @@ figdes  {
  position: sticky;
  top: 0px;
  z-index: 5; 
- background-color: darkgray
+ background-color: hsl(240,40%,40%);
+ color: hsl(240,80%,15%);
+ border: 4px ridge hsl(240,80%,15%);
+ 
 }
 
 figdes #left {
@@ -22,6 +44,7 @@ figdes #right {
  left: 80%;
 }
 
+
 figureA, figureAB, figureB, figureBC, 
 figureC, figureCA, figureD, figureF, figureG {
  display: flex;
@@ -32,7 +55,7 @@ figureC, figureCA, figureD, figureF, figureG {
  border: 2px double black;
  position: relative;
  z-index: 3;
- background-color: lightgrey;
+ background-color: hsl(240,40%,60%);
 }
 figureA .truck {
  position: relative;
