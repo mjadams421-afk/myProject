@@ -5,16 +5,13 @@ html {
 
 header {
     background-image: url("Gamefavicon.ico");
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
+    background-repeat: repeat;
     color: hsl(240,85%,10%);
     text-align: center;
     text-decoration: underline;
 }
 
 article navDes {
-    background-color: hsl(240,20%,80%);
     text-align: center;
     color: hsl(240,85%,5%);
     font-size: 2rem;
