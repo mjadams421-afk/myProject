@@ -21,10 +21,12 @@ header {
 
  nav {
   border: 5px groove hsl(60, 90%, 5%);
-  display: flex;
-  flex-direction: column;
-  width: 100%;
+  display: inline-flex;
+  font-size: 2rem;
+  width: 50%;
   height: auto;
+  position: sticky;
+  top: 0%;
  }
 
 article a {
@@ -50,4 +52,8 @@ article a:visited {
 article #mTop {
    text-align: right;
    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+article h1 {
+  border-top: 3px solid black;
 }

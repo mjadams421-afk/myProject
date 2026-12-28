@@ -6,7 +6,7 @@ html {
 header {
     background-image: url("Gamefavicon.ico");
     background-repeat: repeat;
-    color: hsl(240,85%,10%);
+    color: hsl(240,40%,30%);
     text-align: center;
     text-decoration: underline;
 }
