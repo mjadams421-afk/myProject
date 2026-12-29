@@ -147,7 +147,7 @@ table th, table td {
     
 }
 
-table #DataResA, table #DataResB {
+table #DataResA, table #DataResB, table #DataResC {
     background-color: hsl(240, 30%, 80%);
     font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
 }

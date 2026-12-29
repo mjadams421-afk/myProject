@@ -7,13 +7,14 @@ const resultDensity = document.getElementById("resultDensity");
 const resultGpSp = document.getElementById("resultGpSp");
 const LOSResults = document.getElementById("LOSResults");
 const SSDResults = document.getElementById("SSDResults");
+const KEResults = document.getElementById("KEResults");
 //Global variables used in other functions
-let density, flowRate, speed, weight, fps, mps, kph, LOS, spacing;
+let density, flowRate, speed, weight, fps, mps, kph, LOS, spacing, kg, KE;
 
 const variables = () => {
     const flowRateInput = Number(window.prompt("Enter flow rate in vehicles per hour per lane (veh/hr/lane):"));
     const speedInput = Number(window.prompt("Enter speed in miles per hour (mph):"));
-    const weightInput = Number(window.prompt("Enter weight of vehicle in pounds (lbs):"));
+    const weightInput = Number(window.prompt("Enter weight of design vehicle in pounds (lbs):"));
     if (typeof flowRateInput !== "number" || typeof speedInput !== "number" || typeof weightInput !== "number") {
         window.alert("Please enter valid numbers for flow rate, speed, and weight.");
     } else if (flowRateInput <= 0 || speedInput <= 0 || weightInput <= 0) {
@@ -21,6 +22,7 @@ const variables = () => {
     } else {
         flowRate = Math.round(flowRateInput * 10)/10; // Round to one decimal place
         speed = Math.round(speedInput * 10)/10; // Round to one decimal place
+        weight = Math.round(weightInput * 10)/10; //Round to one decimal place
         resultRoot.innerHTML = "You entered a valid value for flow rate of " + flowRate +
         " in vehicles per hour per lane (veh/hr/lane), speed of " + speed + " in miles per hour (mph), and weight of " 
         + weight + " in pounds (lbs).";
@@ -62,6 +64,25 @@ const variables = () => {
     const SSDVal = (1.47 * speed * 2.5) + ((1.075*(speed * speed)) / 11.2);
     const SSD = Math.round(SSDVal * 10)/10; // Round to one decimal place
     SSDResults.innerHTML = "(SSD)  on level ground is: " + SSD + " feet for a speed of " + speed + " miles per hour (mph). This must be checked with the spacing of " + spacing + " feet to ensure that the " + SSD + " is less than the spacing between vehicles.";
+    //Energy calculation based on 25^ impact angle
+    const InputKg = weight * .45;
+    kg = Math.round(InputKg * 10)/10 //round to one decimal place
+    KE = Math.floor((1/2)*kg*((mps*.42)**2));
+    let KERes = ``;
+    if(KE <= 45000){
+      KERes = `${KE} Joules is enough for MASH TL-1`
+    } else if(KE <= 80000){
+      KERes = `${KE} Joules is enough for MASH TL-2`
+    } else if(KE <= 160000){
+      KERes = `${KE} Joules is enough for MASH TL-3`
+    } else if(KE <= 210000){
+      KERes = `${KE} Joules is enough for MASH TL-4`
+    } else if(KE <= 650000){
+      KERes = `${KE} Joules is enough for MASH TL-5 or TL-6`
+    } else {
+      KERes = `${KE} Joules may be over MASH rating, gaurd rail should be given special consideration`
+    }
+    KEResults.innerHTML = KERes;
    }
     
 
