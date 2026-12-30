@@ -6,9 +6,14 @@ html {
 header {
     background-image: url("Gamefavicon.ico");
     background-repeat: repeat;
-    color: hsl(240,40%,30%);
+    color: hsl(240,40%,65%);
     text-align: center;
     text-decoration: underline;
+    transition: color 1s ease-in 0.5s;
+}
+
+header:hover {
+    color: hsl(240,90%,5%);
 }
 
 article navDes {

@@ -23,10 +23,12 @@ header {
   border: 5px groove hsl(60, 90%, 5%);
   display: inline-flex;
   font-size: 2rem;
-  width: 50%;
+  width: 75%;
   height: auto;
   position: sticky;
   top: 0%;
+  background-color: hsl(60, 50%, 70%);
+  z-index: 5;
  }
 
 article a {
@@ -55,5 +57,5 @@ article #mTop {
 }
 
 article h1 {
-  border-top: 3px solid black;
+  border-bottom: 3px solid black;
 }

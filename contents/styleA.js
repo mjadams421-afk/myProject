@@ -9,7 +9,7 @@ const LOSResults = document.getElementById("LOSResults");
 const SSDResults = document.getElementById("SSDResults");
 const KEResults = document.getElementById("KEResults");
 //Global variables used in other functions
-let density, flowRate, speed, weight, fps, mps, kph, LOS, spacing, kg, KE;
+let density, flowRate, speed, weight, fps, mps, kph, LOS, kg, KE;
 
 const variables = () => {
     const flowRateInput = Number(window.prompt("Enter flow rate in vehicles per hour per lane (veh/hr/lane):"));
@@ -59,7 +59,7 @@ const variables = () => {
         LOS = "F";
     }
     LOSResults.innerHTML = "The Level of Service (LOS) is: " + LOS + " for a density of " + density + " vehicles per mile per lane (veh/mi/lane).";
-    }
+    
     //SSD calculation
     const SSDVal = (1.47 * speed * 2.5) + ((1.075*(speed * speed)) / 11.2);
     const SSD = Math.round(SSDVal * 10)/10; // Round to one decimal place
@@ -83,6 +83,7 @@ const variables = () => {
       KERes = `${KE} Joules may be over MASH rating, gaurd rail should be given special consideration`
     }
     KEResults.innerHTML = KERes;
+    }
    }
     
 
