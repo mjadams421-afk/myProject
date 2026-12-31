@@ -89,7 +89,17 @@ const variables = () => {
    }
  //Event Listeners 
  respRoot.addEventListener("click", variables);
- ResTable.removeEventListener("click", variables);
+ const resetTable = () => {
+    resultRoot.textContent = "";
+    resultSpeeds.textContent = "";
+    resultDensity.textContent = "";
+    resultGpSp.textContent = "";
+    LOSResults.textContent = "";
+    SSDResults.textContent = "";
+    KEResults.textContent = "";
+    density = flowRate = speed = weight = fps = mps = kph = LOS = kg = KE = undefined;
+ };
+ ResTable.addEventListener("click", resetTable);
 
  //!PROJECT COST CALCULATIONS!
 
@@ -107,7 +117,7 @@ const variables = () => {
   const timeSpaninpt = Number(window.prompt("Enter years that project will be under construction"));
   const IRateinpt = Number(window.prompt("Enter intrest rate decimal of project as a %"))
   if(typeof PCostinpt !== "number" || typeof PBenefitinpt !== "number" || typeof timeSpaninpt !== "number" || typeof IRateinpt !== "number"){
-    window.alert("Please enter valif numbers for the project paramters")
+    window.alert("Please enter valid numbers for the project paramters")
   } else if( PCostinpt <= 0 || PBenefitinpt <= 0 || timeSpaninpt <= 0 || IRateinpt <= 0){
     window.alert("All values must be greter than 0")
   } else {
