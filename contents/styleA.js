@@ -1,4 +1,4 @@
-
+//!DESIGN VEHICLE CALCULATIONS!
 //gathering data
 const respRoot = document.getElementById("respRoot");
 const resultRoot = document.getElementById("resultRoot");
@@ -8,9 +8,11 @@ const resultGpSp = document.getElementById("resultGpSp");
 const LOSResults = document.getElementById("LOSResults");
 const SSDResults = document.getElementById("SSDResults");
 const KEResults = document.getElementById("KEResults");
+const ResTable = document.getElementById("ResTable");
 //Global variables used in other functions
 let density, flowRate, speed, weight, fps, mps, kph, LOS, kg, KE;
 
+//function for design vehcile
 const variables = () => {
     const flowRateInput = Number(window.prompt("Enter flow rate in vehicles per hour per lane (veh/hr/lane):"));
     const speedInput = Number(window.prompt("Enter speed in miles per hour (mph):"));
@@ -85,7 +87,38 @@ const variables = () => {
     KEResults.innerHTML = KERes;
     }
    }
-    
-
+ //Event Listeners 
  respRoot.addEventListener("click", variables);
+ ResTable.removeEventListener("click", variables);
+
+ //!PROJECT COST CALCULATIONS!
+
+ //gathering data
+ const respRootProj = getElementById("respRootProj");
+ const ResProject = getElementById("ResProject");
+
+ //global variables
+ let FCost, FBenefit, PCost, PBenefit, timeSpan, IRate;
+
+ //function for design vehicle
+ const ProjCost = () => {
+  const PCostinpt = Number(window.prompt("Enter money amount of project present cost"));
+  const PBenefitinpt = Number(window.prompt("Enter money amount of present benefits"));
+  const timeSpaninpt = Number(window.prompt("Enter years that project will be under construction"));
+  const IRateinpt = Number(window.prompt("Enter intrest rate decimal of project as a %"))
+  if(typeof PCostinpt !== "number" || typeof PBenefitinpt !== "number" || typeof timeSpaninpt !== "number" || typeof IRateinpt !== "number"){
+    window.alert("Please enter valif numbers for the project paramters")
+  } else if( PCostinpt <= 0 || PBenefitinpt <= 0 || timeSpaninpt <= 0 || IRateinpt <= 0){
+    window.alert("All values must be greter than 0")
+  } else {
+   PCost = Math.round(PCostinpt * 100)/100; //round 2 decimal places
+   PBenefit = Math.round(PBenefitinpt * 100)/100; //round 2 decimal places
+   timeSpan = Math.ceil(timeSpaninpt); //round up
+   IRate = Math.round(IRateinpt * 100)/100; //round 2 decimal places
+   ResProject.innerHTML = `Project Cost $${PCost}, Project Benefit $${PBenefit}, years of project ${timeSpan} years and Intrest rate ${IRate}% are all valid`
+  }
+ }
+
+ respRootProj.addEventListener("click",ProjCost);
+
  

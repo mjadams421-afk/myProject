@@ -155,7 +155,7 @@ table td {
     text-align: center;   
 }
 
-table #DataResA, table #DataResB, table #DataResC {
+table #DataResA, table #DataResB, table #DataResC, table #DataResD {
     background-color: hsl(240, 20%, 75%);
     font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
 }

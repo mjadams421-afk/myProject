@@ -10,15 +10,15 @@
     <h1>Calculations</h1>
   </header>
   <main>
-    <h2>Use button below to perform calculations for design vehicle</h2>
+    <h2>Use buttons below to perform calculations &#x21D3;</h2>
   <div class="cont">
    <div id="calcs">
-     <h4>See table for information on results</h4>
+     <h4>See table for design vehicle calculations &#x21E3;</h4>
 
      <table>
        <thead>
          <tr>
-           <th><button id="respRoot">Gather data and calculate traffic parameters</button></th>
+           <th><button id="respRoot">Gather data for traffic parameters</button></th>
            <th>Make sure vehicles are a Passenger Car Equivalent (PCE)</th>
            <th>Make sure flow rate is during the peak hour</th>
          </tr>
@@ -46,12 +46,31 @@
          </tr>  
          <tr>
            <td><strong> KE(Joules) = 1/2*m*(v*.sine(25))**2 (KE using 25 deg impact angle)</strong></td>
+           <td rowspan="2" colspan="2" ><button id="ResTable">Reset Table data</button> </td>
          </tr>
          <tr id="DataResC">
            <td><p id="KEResults"></p></td>
 
          </tr>
         </tbody>
+     </table>
+     <h4>See table for project cost calculations &#x21E3;</h4>
+     <table>
+       <thead>
+        <tr>
+         <th><button id="respRootProj">Gathering data</button></th>
+         <th>Make sure project costs account for overhead</th>
+         <th>Make sure costs account for any alternatives <em>(value engineering)</em> chosen durring planning</th>
+        </tr>
+       </thead>
+       <tbody>
+         <tr>
+           <td><strong>Verify data is corrrect</strong></td>
+         </tr>
+         <tr id="DataResD">
+          <td id="ResProject"></td>
+         </tr>
+       </tbody>
      </table>
      
    </div>
