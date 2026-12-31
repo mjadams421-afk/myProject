@@ -106,15 +106,18 @@ const variables = () => {
  //gathering data
  const respRootProj = document.getElementById("respRootProj");
  const ResProject = document.getElementById("ResProject");
-
+ const ResFCost = document.getElementById("ResFCost");
+ const ResBtoC = document.getElementById("ResBtoC");
+ const resetTable2 = document.getElementById("resetTable2");
  //global variables
- let FCost, FBenefit, PCost, PBenefit, timeSpan, IRate;
+ let FCost, FBenefit, PCost, PBenefit, servY, constY, IRate, IR;
 
- //function for design vehicle
+ //function for Project
  const ProjCost = () => {
-  const PCostinpt = Number(window.prompt("Enter money amount of project present cost"));
-  const PBenefitinpt = Number(window.prompt("Enter money amount of present benefits"));
-  const timeSpaninpt = Number(window.prompt("Enter years that project will be under construction"));
+  const PCostinpt = Number(window.prompt("Enter money amount for project to be completed"));
+  const PBenefitinpt = Number(window.prompt("Enter money amount of annual benefits if completed"));
+  const timeSpaninpt = Number(window.prompt("Enter years that system will be in service"));
+  const projectTinpt = Number(window.prompt("Enter number of years project will be under construction"));
   const IRateinpt = Number(window.prompt("Enter intrest rate decimal of project as a %"))
   if(typeof PCostinpt !== "number" || typeof PBenefitinpt !== "number" || typeof timeSpaninpt !== "number" || typeof IRateinpt !== "number"){
     window.alert("Please enter valid numbers for the project paramters")
@@ -123,12 +126,35 @@ const variables = () => {
   } else {
    PCost = Math.round(PCostinpt * 100)/100; //round 2 decimal places
    PBenefit = Math.round(PBenefitinpt * 100)/100; //round 2 decimal places
-   timeSpan = Math.ceil(timeSpaninpt); //round up
+   servY = Math.ceil(timeSpaninpt); //round up
+   constY = Math.ceil(projectTinpt); //round up
    IRate = Math.round(IRateinpt * 100)/100; //round 2 decimal places
    ResProject.innerHTML = `Project Cost $${PCost}, Project Benefit $${PBenefit}, years of project ${timeSpan} years and Intrest rate ${IRate}% are all valid`
-  }
+   //Calc future costs
+   IR = IRate/100;
+   let possible = "";
+   FCost = PCost*((1+IR)**constY);
+   FBenefit = PBenefit*((((1+IR)**servY)-1)/IR);
+   if(FBenefit > FCost){
+    possible = "This is viable because the Future Benefit > Future Cost."
+   } else {
+    possible = "This is not viable because the Future Benefit < Future Cost"
+   }
+   ResFCost.innerHTML = `Future cost is: $${FCost}. Future Benefit is: $${FBenefit}. For ${years} years. ${possible}`
+  
+  //Benefit to cost ratio
+  let BenToCost = Math.floor(FBenefit/FCost);
+  ResBtoC.innerHTML = `The Benefit to cost ratio is ${BenToCost}.`
  }
-
+ }
  respRootProj.addEventListener("click",ProjCost);
-
  
+ 
+ const resetTable24 = () =>{
+   ResProject.textContent = "";
+   ResFCost.textContent = "";
+   ResBtoC.textContent = "";
+   FCost = FBenefit = PCost = PBenefit = servY = constY = IRate = IR = undefined;
+ }
+ 
+ resetTable2.addEventListener("click", resetTable24);

@@ -6,7 +6,7 @@
     <link href="Calcs.ico" rel="icon" type="image/x-icon" />
     <link href="../style.css" type="text/css" rel="stylesheet" />
   </head>
-  <header>
+  <header id="CalcHd">
     <h1>Calculations</h1>
   </header>
   <main>
@@ -58,17 +58,24 @@
      <table>
        <thead>
         <tr>
-         <th><button id="respRootProj">Gathering data</button></th>
+         <th><button id="respRootProj">Gather data for project parameters</button></th>
          <th>Make sure project costs account for overhead</th>
-         <th>Make sure costs account for any alternatives <em>(value engineering)</em> chosen durring planning</th>
+         <th>Make sure costs account for any alternatives <em>(value engineering)</em> chosen durring planning. The Benefits are the annual beneficts from accident/injury/death reduction as a $ amount</th>
         </tr>
        </thead>
        <tbody>
          <tr>
            <td><strong>Verify data is corrrect</strong></td>
+           <td><strong> Future Benefit = Annual Benefits*((((1+inrest rate)**service life)-1)/intrest rate). Future Cost = Present Cost*(1+intrest rate)**years of construction.</strong></td>
+           <td><strong>When a project is viable Benefits/Costs >= 1 </strong></td>
          </tr>
          <tr id="DataResD">
           <td id="ResProject"></td>
+          <td id="ResFCost"></td>
+          <td id="ResBtoC"></td>
+         </tr>
+         <tr>
+           <td colspan ="3"><button id="resetTable2">Reset table</button></td>
          </tr>
        </tbody>
      </table>
@@ -79,5 +86,5 @@
 
 
   </main>
-  <script src="styleA.js" async></script>
+  <script src="styleA.js" defer></script>
   </html>

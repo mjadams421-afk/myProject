@@ -99,6 +99,11 @@ main .cont #planning {
 }
 
 /*On calcs page*/
+
+header #CalcHd {
+    background-image: url(contents/Calcs.ico);
+}
+
 main .cont #calcs {
     grid-area: 1/1/span 5/ span 2;
     border: groove 3px hsl(240, 95%, 0%);
