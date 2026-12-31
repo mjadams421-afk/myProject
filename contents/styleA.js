@@ -104,8 +104,8 @@ const variables = () => {
  //!PROJECT COST CALCULATIONS!
 
  //gathering data
- const respRootProj = getElementById("respRootProj");
- const ResProject = getElementById("ResProject");
+ const respRootProj = document.getElementById("respRootProj");
+ const ResProject = document.getElementById("ResProject");
 
  //global variables
  let FCost, FBenefit, PCost, PBenefit, timeSpan, IRate;
