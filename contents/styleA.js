@@ -115,9 +115,9 @@ const variables = () => {
  //function for Project
  const ProjCost = () => {
   const PCostinpt = Number(window.prompt("Enter money amount for project to be completed"));
+  const projectTinpt = Number(window.prompt("Enter number of years project will be under construction"));
   const PBenefitinpt = Number(window.prompt("Enter money amount of annual benefits if completed"));
   const timeSpaninpt = Number(window.prompt("Enter years that system will be in service"));
-  const projectTinpt = Number(window.prompt("Enter number of years project will be under construction"));
   const IRateinpt = Number(window.prompt("Enter intrest rate decimal of project as a %"))
   if(typeof PCostinpt !== "number" || typeof PBenefitinpt !== "number" || typeof timeSpaninpt !== "number" || typeof IRateinpt !== "number"){
     window.alert("Please enter valid numbers for the project paramters")
@@ -129,7 +129,7 @@ const variables = () => {
    servY = Math.ceil(timeSpaninpt); //round up
    constY = Math.ceil(projectTinpt); //round up
    IRate = Math.round(IRateinpt * 100)/100; //round 2 decimal places
-   ResProject.innerHTML = `Project Cost $${PCost}, Project Benefit $${PBenefit}, years of project ${timeSpan} years and Intrest rate ${IRate}% are all valid`
+   ResProject.innerHTML = `Project Cost $${PCost}, Project Benefit $${PBenefit}, years of construction ${constY}, service life ${servY} years, and interest rate ${IRate}% are all valid`
    //Calc future costs
    IR = IRate/100;
    let possible = "";
@@ -140,7 +140,7 @@ const variables = () => {
    } else {
     possible = "This is not viable because the Future Benefit < Future Cost"
    }
-   ResFCost.innerHTML = `Future cost is: $${FCost}. Future Benefit is: $${FBenefit}. For ${years} years. ${possible}`
+   ResFCost.innerHTML = `Future cost is: $${FCost}. Future Benefit is: $${FBenefit}. For ${servY} service years. ${possible}`
   
   //Benefit to cost ratio
   let BenToCost = Math.floor(FBenefit/FCost);
