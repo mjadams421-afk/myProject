@@ -22,7 +22,7 @@ header {
 /*Grid layout for main content*/
 main .cont {
   display: grid;
-  grid-template: repeat (6, 1fr) / 5fr 1fr;
+  grid-template: repeat (6, 1fr) / 5fr 1fr 0.2fr;
   gap: 10px;
   width: 100%;
   height: auto;

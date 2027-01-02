@@ -22,7 +22,7 @@ header {
  nav {
   border: 5px groove hsl(60, 90%, 5%);
   display: inline-flex;
-  font-size: 1.5rem;
+  font-size: 1.1rem;
   width: 85%;
   height: auto;
   position: sticky;
@@ -58,6 +58,7 @@ article a:visited {
 article #mTop {
    text-align: right;
    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+   z-index: 10;
 }
 
 article h1 {
